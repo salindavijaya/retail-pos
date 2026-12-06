@@ -1,0 +1,20 @@
+id,title,epic,sprint,milestone,size
+T-001,Solution skeleton and build settings,E0,0,M0 Foundations and spikes,S
+T-002,"CI workflow: build, test, format",E0,0,M0 Foundations and spikes,S
+T-003,Architecture tests and banned-API rules,E0,0,M0 Foundations and spikes,M
+T-004,"Spike S-1: WPF, Sinhala UI and laptop facts",E0,0,M0 Foundations and spikes,M
+T-005,Spike S-2: raw ESC/POS and Sinhala raster printing,E0,0,M0 Foundations and spikes,L
+T-006,Spike S-3: numerics and scaled-integer round trip,E0,0,M0 Foundations and spikes,M
+T-007,Spike S-4: SQLite durability harness,E0,0,M0 Foundations and spikes,M
+T-008,Spike S-6: scanner burst detection,E0,0,M0 Foundations and spikes,S
+T-009,Spike S-8: label PDF with Sinhala and barcodes,E0,0,M0 Foundations and spikes,M
+T-010,"Spike S-7: installer build, upgrade and uninstall",E0,0,M0 Foundations and spikes,M
+T-011,"Spike S-5: backup snapshot, encryption and restore prototype",E0,0,M0 Foundations and spikes,L
+T-012,Apply spike outcomes to the design documents,E0,0,M0 Foundations and spikes,S
+T-020,"Money, quantity and cost types with central rounding",E1,1,M1 Domain and data foundation,M
+T-021,Unit conversion and decimals rules,E1,1,M1 Domain and data foundation,S
+T-022,Weighted-average cost calculator,E1,1,M1 Domain and data foundation,M
+T-023,"Pricing engine: discounts, allocation, rounding line",E1,1,M1 Domain and data foundation,M
+T-024,Return value and receivable-first split calculator,E1,1,M1 Domain and data foundation,M
+T-025,Credit allocation calculator,E1,1,M1 Domain and data foundation,M
+T-026,Cash expected-closing calculator and session rules,E1,1,M1 Domain and data foundation,S
