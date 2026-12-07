@@ -56,7 +56,7 @@ Use repository rulesets (or classic branch protection) on **both** `development`
 For `development`:
 
 - Require a pull request before merging; block direct pushes, force pushes and branch deletion.
-- Require status checks to pass (build, tests, analyzers, format) and require the branch to be up to date.
+- Require the `build-test` status check to pass (Release build, tests and format verification) and require the branch to be up to date.
 - Require conversation resolution before merging.
 - Add `CODEOWNERS` so the owner is automatically requested as reviewer.
 - Restrict who can merge to the owner.

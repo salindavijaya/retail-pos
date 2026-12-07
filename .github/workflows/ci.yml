@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  pull_request:
+    branches:
+      - development
+      - main
+  push:
+    branches:
+      - development
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build-test:
+    runs-on: windows-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4.2.2
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4.3.1
+        with:
+          global-json-file: global.json
+
+      - name: Restore packages
+        run: dotnet restore Pos.sln
+
+      - name: Build
+        run: dotnet build Pos.sln --configuration Release --no-restore
+
+      - name: Run tests
+        run: dotnet test Pos.sln --configuration Release --no-build --no-restore --logger trx --results-directory TestResults
+
+      - name: Verify formatting
+        run: dotnet format Pos.sln --verify-no-changes --no-restore
+
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4.6.2
+        with:
+          name: test-results
+          path: TestResults/**/*.trx
+          if-no-files-found: warn
