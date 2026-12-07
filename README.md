@@ -45,3 +45,5 @@ dotnet restore Pos.sln
 dotnet build Pos.sln
 dotnet test Pos.sln
 ```
+
+For pull requests and pushes to `development` or `main`, the required GitHub Actions status check is `build-test`. Review workflow changes before selecting **Approve and run workflows** for a Copilot pull request.
