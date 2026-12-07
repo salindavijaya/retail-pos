@@ -1,0 +1,22 @@
+## Build output
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## .NET
+TestResults/
+*.trx
+*.coverage
+
+## Local application data
+/data/
+
+## OS files
+Thumbs.db
+.DS_Store

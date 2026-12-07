@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
+    <PackageReference Include="FsCheck.Xunit" />
+    <ProjectReference Include="..\..\src\Pos.Domain\Pos.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Pos.Application\Pos.Application.csproj" />
+    <ProjectReference Include="..\..\src\Pos.Infrastructure.Sqlite\Pos.Infrastructure.Sqlite.csproj" />
+    <ProjectReference Include="..\..\src\Pos.Infrastructure.Printing\Pos.Infrastructure.Printing.csproj" />
+    <ProjectReference Include="..\..\src\Pos.Infrastructure.Backup\Pos.Infrastructure.Backup.csproj" />
+    <ProjectReference Include="..\..\src\Pos.Infrastructure.Hardware\Pos.Infrastructure.Hardware.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+</Project>
