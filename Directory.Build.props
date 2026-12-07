@@ -16,4 +16,9 @@
   <PropertyGroup Condition="'$(MSBuildProjectName)' != 'Pos.UI'">
     <TargetFramework>net10.0</TargetFramework>
   </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.BannedApiAnalyzers" PrivateAssets="all" />
+    <AdditionalFiles Include="$(MSBuildProjectDirectory)\BannedSymbols.txt" Condition="Exists('$(MSBuildProjectDirectory)\BannedSymbols.txt')" />
+  </ItemGroup>
 </Project>

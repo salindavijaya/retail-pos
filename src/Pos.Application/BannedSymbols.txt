@@ -1,0 +1,14 @@
+P:System.DateTime.Now;Use IClock instead of the local system clock.
+P:System.DateTime.UtcNow;Use IClock instead of the system clock.
+P:System.DateTimeOffset.Now;Use IClock instead of the local system clock.
+P:System.DateTimeOffset.UtcNow;Use IClock instead of the system clock.
+T:System.Single;Use decimal or a scaled integer because floating-point values are not allowed in money or quantity code.
+T:System.Double;Use decimal or a scaled integer because floating-point values are not allowed in money or quantity code.
+T:System.Net.Http.HttpClient;R1 must not make network calls.
+T:System.Net.WebClient;R1 must not make network calls.
+T:System.Net.Sockets.Socket;R1 must not use sockets.
+T:System.Net.Sockets.TcpClient;R1 must not use sockets.
+T:System.Net.Sockets.TcpListener;R1 must not use sockets.
+T:System.Net.Sockets.UdpClient;R1 must not use sockets.
+T:System.Net.Sockets.NetworkStream;R1 must not use sockets.
+T:System.Net.Sockets.SocketAsyncEventArgs;R1 must not use sockets.

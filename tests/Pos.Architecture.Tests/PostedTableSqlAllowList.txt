@@ -1,0 +1,3 @@
+# Add only migration files that define intentional immutability triggers.
+# Format: repository-relative migration file path | reason
+# Paths must be under src/.../Migrations and contain only trigger definitions.
