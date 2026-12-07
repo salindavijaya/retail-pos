@@ -1,0 +1,36 @@
+# Prepares the environment GitHub Copilot's coding agent works in.
+# Commit this file to the default branch (`development`) yourself (a human), before assigning the first ticket.
+# The job MUST be called `copilot-setup-steps` or Copilot ignores it.
+# Windows runner: the product targets Windows (WPF, Windows printing). If the first run shows
+# that Windows is not available for your plan, change runs-on to ubuntu-latest and tell Claude:
+# domain, application and SQLite tickets still work there, but UI and printing code cannot be run.
+name: "Copilot Setup Steps"
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/copilot-setup-steps.yml
+  pull_request:
+    paths:
+      - .github/workflows/copilot-setup-steps.yml
+
+jobs:
+  copilot-setup-steps:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Restore packages
+        # Fails harmlessly until T-001 has created the solution.
+        continue-on-error: true
+        run: dotnet restore

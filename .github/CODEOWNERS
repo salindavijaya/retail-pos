@@ -1,0 +1,3 @@
+# Replace OWNER-GITHUB-USERNAME with the repository owner's GitHub username.
+# The owner is requested as reviewer on every change.
+* @OWNER-GITHUB-USERNAME
