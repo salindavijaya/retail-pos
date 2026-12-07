@@ -38,4 +38,10 @@ Claude and the owner plan, decide and refine tickets. GitHub Copilot implements 
 
 ## Build and run
 
-To be filled in by the Sprint 0 foundation tickets. Until then there is nothing to build.
+Run these commands from the repository root on Windows:
+
+```powershell
+dotnet restore Pos.sln
+dotnet build Pos.sln
+dotnet test Pos.sln
+```
