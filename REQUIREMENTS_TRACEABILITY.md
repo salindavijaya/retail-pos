@@ -26,5 +26,6 @@ Requirements without a brief source are marked [ADD] in the approved baseline an
 | 2.18 | Installation and import | FR-INS-01 to 03, FR-IMP-01 to 07 | DEPLOYMENT_GUIDE, DATABASE_DESIGN section 4 | S-7; import tests | T-110 to T-112, T-131, T-133 |
 | 2.19 | Diagnostics | FR-DIA-01 to 04, FR-UPD-05 | SECURITY, DATABASE_DESIGN section 5 | Integrity and reconciler tests; bundle masking test | T-037, T-132 |
 | 2.20 | Commercial customization | FR-INS-04, FR-INS-05, FR-RCP-07, FR-CAT-06 | ARCHITECTURE | Settings tests | T-130 |
+| SRS | Automated build, test and format checks | NFR-MNT-01 | DEVELOPMENT_WORKFLOW section 7, CODING_STANDARDS section 9, TESTING_STRATEGY section 7 | CI `build-test`; deliberate failing-test run (pending GitHub run) | T-003 |
 | 2.21 | Exclusions | REQUIREMENTS section 2 | DECISIONS | n/a (guarded by review) | n/a |
 | D-18, AM-05 | Tax seam and conditional R2 module | FR-TAX-01, FR-TAX-02 | DATABASE_DESIGN, DECISIONS ADR-010 | Schema tests for reserved columns | T-035, T-036 |
