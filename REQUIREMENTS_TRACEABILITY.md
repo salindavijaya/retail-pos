@@ -7,7 +7,7 @@ Requirements without a brief source are marked [ADD] in the approved baseline an
 | Brief | Topic | Requirement IDs | Design and rules | Planned tests | Tickets |
 |---|---|---|---|---|---|
 | 2.1 | Environment, offline, platforms | FR-INS-08, FR-HW-01 to 06, NFR-AVL-01, NFR-COMP-01 | ARCHITECTURE, DEPLOYMENT_GUIDE | Platform spike S-1; offline run test | T-001, T-004, T-133 |
-| 2.2 | Languages and Sinhala | FR-INS-05, FR-RCP-03, FR-RCP-08, FR-HW-05, NFR-USE-01, NFR-L10N-01 | ARCHITECTURE section 5, HARDWARE_INTEGRATION | S-1, S-2, string review | T-004, T-005, T-080, T-090 |
+| 2.2 | Languages and Sinhala | FR-INS-05, FR-RCP-03, FR-RCP-08, FR-HW-05, NFR-USE-01, NFR-L10N-01 | ARCHITECTURE section 5, HARDWARE_INTEGRATION | S-1 (shop-laptop evidence pending), S-2, string review | T-004, T-005, T-080, T-090 |
 | 2.3 | Product catalogue | FR-CAT-01 to 10, FR-BAR-01 | DOMAIN_RULES SPEC-U, DATABASE_DESIGN | Catalogue and unit tests | T-021, T-032, T-050, T-051 |
 | 2.4 | Inventory and costing | FR-INV-01 to 09, FR-IMP-04 | DOMAIN_RULES SPEC-N, SPEC-C | Vectors N-1, C-1; property tests; S-3 | T-020 to T-022, T-052 to T-054 |
 | 2.5 | Barcodes and labels | FR-BAR-02 to 06 | DOMAIN_RULES SPEC-U, HARDWARE_INTEGRATION | S-6, S-8 | T-009, T-051, T-126 |
