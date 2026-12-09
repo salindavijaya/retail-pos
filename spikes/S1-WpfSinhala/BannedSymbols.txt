@@ -1,0 +1,8 @@
+T:System.Net.Http.HttpClient;R1 must not make network calls.
+T:System.Net.WebClient;R1 must not make network calls.
+T:System.Net.Sockets.Socket;R1 must not use sockets.
+T:System.Net.Sockets.TcpClient;R1 must not use sockets.
+T:System.Net.Sockets.TcpListener;R1 must not use sockets.
+T:System.Net.Sockets.UdpClient;R1 must not use sockets.
+T:System.Net.Sockets.NetworkStream;R1 must not use sockets.
+T:System.Net.Sockets.SocketAsyncEventArgs;R1 must not use sockets.

@@ -1,0 +1,153 @@
+<Window x:Class="S1WpfSinhala.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="{DynamicResource AppTitle}"
+        Width="1120"
+        Height="900"
+        MinWidth="900"
+        MinHeight="700"
+        UseLayoutRounding="True"
+        SnapsToDevicePixels="True"
+        Loaded="Window_Loaded">
+    <DockPanel Margin="16">
+        <Grid DockPanel.Dock="Top" Margin="0,0,0,12">
+            <TextBlock Text="{DynamicResource AppHeading}"
+                       FontSize="24"
+                       FontWeight="SemiBold"
+                       VerticalAlignment="Center" />
+            <ComboBox x:Name="LanguageSelector"
+                      Width="190"
+                      HorizontalAlignment="Right"
+                      SelectedIndex="0"
+                      SelectionChanged="LanguageSelector_SelectionChanged">
+                <ComboBoxItem Content="{DynamicResource EnglishLanguage}" Tag="en" />
+                <ComboBoxItem Content="{DynamicResource SinhalaLanguage}" Tag="si" />
+            </ComboBox>
+        </Grid>
+
+        <Border DockPanel.Dock="Top"
+                Padding="12"
+                Margin="0,0,0,12"
+                BorderBrush="#FFB8C2CC"
+                BorderThickness="1"
+                CornerRadius="4">
+            <StackPanel>
+                <TextBlock Text="{DynamicResource DiagnosticsHeading}" FontWeight="SemiBold" />
+                <TextBlock x:Name="MetricsText"
+                           Text="{DynamicResource MetricsPending}"
+                           TextWrapping="Wrap"
+                           Margin="0,4,0,0" />
+                <TextBlock x:Name="LogText"
+                           Text="{DynamicResource LogPending}"
+                           TextWrapping="Wrap"
+                           Margin="0,4,0,0" />
+            </StackPanel>
+        </Border>
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+
+                    <Border Grid.Column="0"
+                            Padding="12"
+                            Margin="0,0,6,12"
+                            BorderBrush="#FFB8C2CC"
+                            BorderThickness="1"
+                            CornerRadius="4">
+                        <StackPanel>
+                            <TextBlock Text="{DynamicResource BundledFontHeading}"
+                                       FontWeight="SemiBold"
+                                       Margin="0,0,0,8" />
+                            <TextBlock Text="{DynamicResource Sample9Point}"
+                                       FontSize="12"
+                                       FontFamily="pack://application:,,,/Assets/#Noto Sans Sinhala"
+                                       TextWrapping="Wrap"
+                                       Margin="0,0,0,8" />
+                            <TextBlock Text="{DynamicResource Sample11Point}"
+                                       FontSize="14.6667"
+                                       FontFamily="pack://application:,,,/Assets/#Noto Sans Sinhala"
+                                       TextWrapping="Wrap"
+                                       Margin="0,0,0,8" />
+                            <TextBlock Text="{DynamicResource Sample13Point}"
+                                       FontSize="17.3333"
+                                       FontFamily="pack://application:,,,/Assets/#Noto Sans Sinhala"
+                                       TextWrapping="Wrap" />
+                        </StackPanel>
+                    </Border>
+
+                    <Border Grid.Column="1"
+                            Padding="12"
+                            Margin="6,0,0,12"
+                            BorderBrush="#FFB8C2CC"
+                            BorderThickness="1"
+                            CornerRadius="4">
+                        <StackPanel>
+                            <TextBlock Text="{DynamicResource NirmalaFontHeading}"
+                                       FontWeight="SemiBold"
+                                       Margin="0,0,0,8" />
+                            <TextBlock Text="{DynamicResource Sample9Point}"
+                                       FontSize="12"
+                                       FontFamily="Nirmala UI"
+                                       TextWrapping="Wrap"
+                                       Margin="0,0,0,8" />
+                            <TextBlock Text="{DynamicResource Sample11Point}"
+                                       FontSize="14.6667"
+                                       FontFamily="Nirmala UI"
+                                       TextWrapping="Wrap"
+                                       Margin="0,0,0,8" />
+                            <TextBlock Text="{DynamicResource Sample13Point}"
+                                       FontSize="17.3333"
+                                       FontFamily="Nirmala UI"
+                                       TextWrapping="Wrap" />
+                        </StackPanel>
+                    </Border>
+                </Grid>
+
+                <Border Padding="12"
+                        Margin="0,0,0,12"
+                        BorderBrush="#FFB8C2CC"
+                        BorderThickness="1"
+                        CornerRadius="4">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource SinhalaInputHeading}"
+                                   FontWeight="SemiBold"
+                                   Margin="0,0,0,4" />
+                        <TextBlock Text="{DynamicResource SinhalaInputHint}"
+                                   TextWrapping="Wrap"
+                                   Margin="0,0,0,8" />
+                        <TextBox x:Name="SinhalaInput"
+                                 MinHeight="44"
+                                 FontFamily="Nirmala UI"
+                                 FontSize="20"
+                                 VerticalContentAlignment="Center"
+                                 AutomationProperties.Name="{DynamicResource SinhalaInputHeading}" />
+                    </StackPanel>
+                </Border>
+
+                <Border Padding="12"
+                        BorderBrush="#FFB8C2CC"
+                        BorderThickness="1"
+                        CornerRadius="4">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource TouchTargetsHeading}"
+                                   FontWeight="SemiBold"
+                                   Margin="0,0,0,4" />
+                        <TextBlock Text="{DynamicResource TouchTargetsHint}"
+                                   TextWrapping="Wrap"
+                                   Margin="0,0,0,8" />
+                        <UniformGrid x:Name="TouchTargetGrid"
+                                     Columns="4"
+                                     HorizontalAlignment="Left" />
+                        <TextBlock x:Name="TouchFeedbackText"
+                                   Text="{DynamicResource TouchFeedbackInitial}"
+                                   Margin="0,8,0,0" />
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+    </DockPanel>
+</Window>

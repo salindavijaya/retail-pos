@@ -1,0 +1,24 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <sys:String x:Key="AppTitle" xmlns:sys="clr-namespace:System;assembly=mscorlib">S-1 සිංහල සහ WPF පරීක්ෂාව</sys:String>
+    <sys:String x:Key="AppHeading" xmlns:sys="clr-namespace:System;assembly=mscorlib">සිංහල දර්ශනය, ආදානය සහ ස්පර්ශ පරීක්ෂාව</sys:String>
+    <sys:String x:Key="EnglishLanguage" xmlns:sys="clr-namespace:System;assembly=mscorlib">English</sys:String>
+    <sys:String x:Key="SinhalaLanguage" xmlns:sys="clr-namespace:System;assembly=mscorlib">සිංහල</sys:String>
+    <sys:String x:Key="DiagnosticsHeading" xmlns:sys="clr-namespace:System;assembly=mscorlib">ආරම්භය සහ තිර විස්තර</sys:String>
+    <sys:String x:Key="MetricsPending" xmlns:sys="clr-namespace:System;assembly=mscorlib">මිනුම් ලබා ගනිමින්...</sys:String>
+    <sys:String x:Key="MetricsFormat" xmlns:sys="clr-namespace:System;assembly=mscorlib">ආරම්භය: {0:N0} ms | මතකය: {1:N1} MiB | ප්‍රධාන තිරය: {2} x {3} px | පරිමාණය: {4:P0} x {5:P0}</sys:String>
+    <sys:String x:Key="LogPending" xmlns:sys="clr-namespace:System;assembly=mscorlib">විස්තර සටහන ලියමින්...</sys:String>
+    <sys:String x:Key="LogPathFormat" xmlns:sys="clr-namespace:System;assembly=mscorlib">විස්තර සටහන එක් කළේ: {0}</sys:String>
+    <sys:String x:Key="LogFailureFormat" xmlns:sys="clr-namespace:System;assembly=mscorlib">විස්තර සටහන ලිවීමට නොහැකි විය: {0}</sys:String>
+    <sys:String x:Key="BundledFontHeading" xmlns:sys="clr-namespace:System;assembly=mscorlib">ඇතුළත් කළ අකුරු: Noto Sans Sinhala</sys:String>
+    <sys:String x:Key="NirmalaFontHeading" xmlns:sys="clr-namespace:System;assembly=mscorlib">Windows අකුරු: Nirmala UI</sys:String>
+    <sys:String x:Key="Sample9Point" xmlns:sys="clr-namespace:System;assembly=mscorlib">9 pt&#10;ශ්‍රී ලංකා&#10;සහල් (කිලෝ 1)      රු. 250.00&#10;සීනි (කිලෝ 1)       රු. 280.00&#10;සිමෙන්ති බෑග් 1    රු. 2,150.00&#10;මුළු එකතුව          රු. 2,680.00&#10;ස්තූතියි! නැවත එන්න</sys:String>
+    <sys:String x:Key="Sample11Point" xmlns:sys="clr-namespace:System;assembly=mscorlib">11 pt&#10;ශ්‍රී ලංකා&#10;සහල් (කිලෝ 1)      රු. 250.00&#10;සීනි (කිලෝ 1)       රු. 280.00&#10;සිමෙන්ති බෑග් 1    රු. 2,150.00&#10;මුළු එකතුව          රු. 2,680.00&#10;ස්තූතියි! නැවත එන්න</sys:String>
+    <sys:String x:Key="Sample13Point" xmlns:sys="clr-namespace:System;assembly=mscorlib">13 pt&#10;ශ්‍රී ලංකා&#10;සහල් (කිලෝ 1)      රු. 250.00&#10;සීනි (කිලෝ 1)       රු. 280.00&#10;සිමෙන්ති බෑග් 1    රු. 2,150.00&#10;මුළු එකතුව          රු. 2,680.00&#10;ස්තූතියි! නැවත එන්න</sys:String>
+    <sys:String x:Key="SinhalaInputHeading" xmlns:sys="clr-namespace:System;assembly=mscorlib">සිංහල යතුරුපුවරු ආදානය</sys:String>
+    <sys:String x:Key="SinhalaInputHint" xmlns:sys="clr-namespace:System;assembly=mscorlib">Windows සිංහල යතුරුපුවරුවෙන් සිංහල ටයිප් කර, Windows ස්පර්ශ යතුරුපුවරුවෙන්ද නැවත උත්සාහ කරන්න.</sys:String>
+    <sys:String x:Key="TouchTargetsHeading" xmlns:sys="clr-namespace:System;assembly=mscorlib">ස්පර්ශ ඉලක්ක: අවම 48 x 48 px</sys:String>
+    <sys:String x:Key="TouchTargetsHint" xmlns:sys="clr-namespace:System;assembly=mscorlib">අංක කළ කොටු ස්පර්ශ කරන්න. මවුසය සහ යතුරුපුවරුවෙන්ද ක්‍රියා කරයි.</sys:String>
+    <sys:String x:Key="TouchFeedbackInitial" xmlns:sys="clr-namespace:System;assembly=mscorlib">සක්‍රිය කළ බොත්තම්: 0</sys:String>
+    <sys:String x:Key="TouchFeedbackFormat" xmlns:sys="clr-namespace:System;assembly=mscorlib">සක්‍රිය කළ බොත්තම්: {0}</sys:String>
+</ResourceDictionary>
