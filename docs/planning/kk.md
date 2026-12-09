@@ -1,0 +1,1 @@
+#attachment:COPILOT_PROMPTS.md #attachment:copilot-instructions.md https://github.com/salindavijaya/retail-pos/issues/7#issue-6832070439 implement this issue , before implementing follow the instructions in attached two file , finally commit changes and raise PR 
