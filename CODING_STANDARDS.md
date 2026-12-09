@@ -59,6 +59,7 @@
 ## 9. Style and hygiene
 
 - Follow `.editorconfig` (created in Sprint 0). Format before committing.
+- Banned APIs are listed per project in `BannedSymbols.txt` and enforced as errors by `Microsoft.CodeAnalysis.BannedApiAnalyzers`. Request an exception in a ticket with its justification and scope; only the owner may approve it before the relevant list is changed. Do not suppress the diagnostic in source.
 - Comments explain why, not what. Remove dead code and unused usings.
 - Commit messages follow Conventional Commits as set out in `DEVELOPMENT_WORKFLOW.md` section 4: `type(scope): imperative summary` of 72 characters or fewer, a body, and a `Refs #123` footer. One ticket is one commit in `development` (squash merge).
 - No secrets, personal data or real shop data in the repository, tests or fixtures. Use synthetic data.
